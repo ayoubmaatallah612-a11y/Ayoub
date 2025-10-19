@@ -1,34 +1,100 @@
-# Gradle files
-.gradle/
-build/
+DOCTYPE html>
+<html>
+<head>
+  <title>موقعي الشخصي - أيوب</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      color: #ff4500;
+    }
+    p {
+      font-size: 18px;
+      color: #333333;
+      margin: 10px 0 30px 0;
+    }
+    img {
+      border: 5px solid #0000ff;
+      display: block;
+      margin: 10px auto;
+      width: 250px;
+      border-radius: 10px;
+    }
+    a {
+      color:#ff1456;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 10px;
+    }
+    ul {
+      color: #ff1493;
+      list-style-type: square;
+      text-align: left;
+      display: inline-block;
+      margin-top: 20px;
+    }
+    table {
+      width: 60%;
+      border-collapse: collapse;
+      margin: 20px auto;
+    }
+    th, td {
+      border: 1px solid #333;
+      padding: 10px;
+      text-align: center;
+    }
+    button {
+      margin: 10px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>welcome to my site web 💫</h1>
+  <p>AYOUB MAATALLAH</p>
 
-# Local configuration file (sdk path, etc)
-local.properties
+  <img id="myImage" src="https://i.ibb.co/hRcbSvYZ/sit.webp" alt="صورة مفضلة">
 
-# Log/OS Files
-*.log
+  <h2>my media count</h2>
+  <a href="https://www.instagram.com/ayoub_mattalah?igsh=MXEycjR3bXF5dXg3dg==" target="_blank">my instagram</a>
+  <a href="https://www.facebook.com/share/15fRF13wMm/" target="_blank">My facebook</a>
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
+  <h2>My hobbies😊:</h2>
+  <ul>
+    <li>programmer</li>
+    <li>Reading</li>
+    <li>Gym bro</li>
+  </ul>
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+  <h2>Daily activity</h2>
+  <table>
+    <tr>
+      <th>time</th>
+      <th>activity</th>
+    </tr>
+    <tr>
+      <td>08:00</td>
+      <td>Breakfast</td>
+    </tr>
+    <tr>
+      <td>10:00</td>
+      <td>study</td>
+    </tr>
+    <tr>
+      <td>14:00</td>
+      <td>boxe</td>
+    </tr>
+  </table>
 
-# Keystore files
-*.jks
-*.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
+  <h2> Interact with me💗</h2>
+  <button onclick="document.getElementById('myImage').src='https://i.ibb.co/d0zxsrnx/9e2425fa03154d687405b82403b97f72.webp'">Change the picture</button>
+  <button onclick="document.body.style.backgroundColor='lightgreen'">Change background</button>
+  <button onclick="document.querySelector('p').innerText='Thanks for visiting😘'">Change text</button>
+</body>
+</html>
